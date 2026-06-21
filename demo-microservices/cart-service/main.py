@@ -8,6 +8,8 @@ from fastapi import FastAPI, HTTPException
 from registry_client import MeshRegistryClient
 
 
+import utils.transport
+import utils.session
 SERVICE_NAME = os.getenv("SERVICE_NAME", "cart-service")
 SERVICE_VERSION = os.getenv("SERVICE_VERSION", "1.0.0")
 SERVICE_BIND_HOST = os.getenv("SERVICE_BIND_HOST", "127.0.0.1")
